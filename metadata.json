@@ -1,0 +1,6 @@
+{
+  "name": "Sweet Cravings",
+  "description": "Sweet Cravings artisan bakery and patisserie — handcrafted cakes, French pastries, tarts, and confections baked fresh every morning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
